@@ -9,7 +9,7 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: ADMIN_PASSWORD
-        sync: false   # you type it in the Render dashboard
+        generateValue: true   # see it in Render: service > Environment
       - key: DB_HOST
         fromDatabase: { name: cinema-db, property: host }
       - key: DB_PORT

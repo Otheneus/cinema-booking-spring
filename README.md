@@ -94,7 +94,7 @@ node scripts/race.mjs http://localhost:8080 100
 
 ## Deploy (Render)
 
-`render.yaml` is a Render Blueprint. It sets up a Docker web service and a free PostgreSQL database, and wires the DB settings in. Steps: **New → Blueprint → this repo**, then type an `ADMIN_PASSWORD` in the dashboard.
+`render.yaml` is a Render Blueprint. It sets up a Docker web service and a free PostgreSQL database, and wires the DB settings in. Steps: **New → Blueprint → this repo**, Render generates `JWT_SECRET` and `ADMIN_PASSWORD`. You can see the admin password under the service's **Environment** tab.
 
 ## API
 
