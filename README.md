@@ -4,6 +4,8 @@ A cinema seat-booking API in **Java 21 / Spring Boot 4**, with **Spring Data JPA
 
 It ports my earlier ASP.NET Core + React cinema project to the Spring stack.
 
+**Live:** https://cinema-booking-c6ja.onrender.com · [Swagger UI](https://cinema-booking-c6ja.onrender.com/swagger-ui.html) (free Render instance, so the first request after it sleeps takes about 50 s)
+
 **Headline:** 100 users send `POST /book` for the same seat at the same moment. Exactly **1 gets `201`** and **99 get `409`**. This was checked for 5 seats in a row (`ConcurrentBookingTest`) and against the Docker Compose stack (`scripts/race.mjs`).
 
 ## Stack
