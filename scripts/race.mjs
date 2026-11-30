@@ -35,6 +35,7 @@ for (let i = 0; i < N; i += 10) {
         if (r.status !== 201) throw new Error(`register failed: ${r.status}`);
         tokens.push(r.data.token);
     }
+    console.log(`registered ${tokens.length}/${N} users`); // slow on small servers (bcrypt)
 }
 
 console.log(`screening ${id}: firing ${N} parallel bookings for row 1, seat 1 at ${base}`);
