@@ -69,6 +69,8 @@ seat 1-1     : booked
 PASS: exactly 1 of 100 requests booked the seat
 ```
 
+The same script against the live Render deployment (`node scripts/race.mjs https://cinema-booking-c6ja.onrender.com 100`, 2026-11-30) also gave **PASS**: 1 request got `201` and 99 got `409`.
+
 ## Run it
 
 **Docker Compose** (app + PostgreSQL):
