@@ -1,0 +1,8 @@
+target/
+*.iml
+.idea/
+.vscode/
+frontend/node_modules/
+frontend/build/
+src/main/resources/static/
+.env

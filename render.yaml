@@ -1,0 +1,28 @@
+# Render Blueprint: New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: cinema-booking
+    runtime: docker
+    plan: free
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false   # you type it in the Render dashboard
+      - key: DB_HOST
+        fromDatabase: { name: cinema-db, property: host }
+      - key: DB_PORT
+        fromDatabase: { name: cinema-db, property: port }
+      - key: DB_NAME
+        fromDatabase: { name: cinema-db, property: database }
+      - key: DB_USER
+        fromDatabase: { name: cinema-db, property: user }
+      - key: DB_PASSWORD
+        fromDatabase: { name: cinema-db, property: password }
+
+databases:
+  - name: cinema-db
+    plan: free
+    databaseName: cinema
+    user: cinema
